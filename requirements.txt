@@ -1,0 +1,22 @@
+# Telegram Bot
+python-telegram-bot==21.3
+
+# Embeddings and Vector Search
+sentence-transformers==3.0.1
+numpy==1.26.4
+
+# SQLite with vector support
+sqlite-vec==0.1.1
+
+# LLM Integration
+openai==1.35.0
+
+# Image Processing
+Pillow==10.3.0
+transformers==4.41.2
+torch==2.3.1
+accelerate==0.31.0
+
+# Utilities
+python-dotenv==1.0.1
+aiohttp==3.9.5
